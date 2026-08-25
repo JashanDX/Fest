@@ -18,4 +18,4 @@ Sukriti Lohani — Integration & Testing
 
 
 
-deploy: https://joshimayank1813-svg.github.io/Webathon/
+deploy link: https://jashandx.github.io/Fest
