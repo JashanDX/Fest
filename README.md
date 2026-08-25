@@ -1,4 +1,4 @@
-Our Contribution
+#Our Contribution
 Jashandeep Singh — HTML Structure
 
 “I worked mainly on the HTML structure of the website. I created the different sections, headings, forms, buttons, images, and organized the overall content.”
